@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Verify Maven Local publication and signed Maven Central bundles with Kotlin Toolchain 0.15.0.
+
 ## 1.0.1
 
 - Update actions/upload-artifact to 7.0.2 for publication artifacts.
